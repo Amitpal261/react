@@ -1,0 +1,92 @@
+*{
+    box-sizing: border-box;
+}
+body{
+  margin: 0;
+  padding: 0;
+  height: 1000vh;
+  width: 100wh;
+  display: flex;
+  background: radial-gradient( #d7e2e7, #42baee);
+  background-repeat: no-repeat;
+}
+.main{
+    margin-top: 50px;
+    width: 500px;
+    padding: 20px;
+    padding-left: 30px;
+
+}
+
+.note-list{
+    display: flex;
+    flex-direction: column;
+    
+    justify-self: flex-end;
+
+    
+}
+.note-list:hover{
+    outline: none;
+    border: none;
+}
+.heading{
+    display: flex;
+    img{
+        padding-top: 5px;
+        height: 80px; 
+    }
+}
+
+.note{
+border-radius: 0.5rem;
+    background-color: white;
+    width: 400px;
+    min-height: 100px;
+    padding: 20px;
+    margin-top: 40px;
+    color: rgb(5, 5, 5);
+    box-shadow: 3px 3px 0 black;
+    
+}
+
+@media(max-width:453){
+    .note{
+        width: 300px;
+    }
+}
+
+.deltbtn{
+        display: flex;
+        align-items: end;
+        background-color: white;
+        outline: none;
+        border: none;
+        margin-bottom: 10px;
+        border-radius: .4rem;
+        margin-left: 335px;
+        margin-top: -35px;
+
+    }
+.create{
+    margin-top: 20PX;
+    border: none;
+    outline: none;
+    background-color: #04b8ff;
+    border-radius: 2rem;
+    width: 200px;
+    font-size: large;
+    font-weight: bold;
+    padding: 5px;
+    color: white;
+    box-shadow: 2px 3px 0 black;
+    img{
+        padding: 5px;
+        height: 30px;
+    }
+}    
+
+.create:hover{
+    transform: scale(1.02);
+}
+

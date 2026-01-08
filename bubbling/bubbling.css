@@ -1,0 +1,29 @@
+body{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+.gp{
+    background-color: brown;
+    width: 100vw;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+.p{
+    background-color: blue;
+    width: 50vw;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+.c{
+    background-color: antiquewhite;
+    width: 25vw;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}

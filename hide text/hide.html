@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            padding: 0;
+            margin: 0;
+            font-family: sans-serif;
+            background-color: brown;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 12px;
+        background-color: white;
+        width: 350px;
+        height: 200px;
+        padding: 40px;
+        margin: 40px,80px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        gap: 20px;
+        }
+        span {
+            width: 200px;
+            height: 40px ;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        button {
+            font-weight: bold;
+            gap: 5px;
+            font-size: large;
+            size: 22px;
+        }
+        button:hover {
+            background-color: rgb(18, 164, 18);
+            color: azure;
+            border: none;
+        }
+
+        .show-div{
+            display: flex;
+            gap: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <p id="full">amit</p>
+        <span><h1 class="name">AMIT</h1></span>
+        <div class="show-div">
+            <button id="show">show</button>
+            <button id="hide">hidden</button>
+        </div>
+        <ul class="ul">
+
+        </ul>
+    </div>
+    <script src="hide.js"></script>
+</body>
+</html>

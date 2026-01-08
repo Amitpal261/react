@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+  body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  justify-content: center; 
+  align-items: center;     
+  background: #0f172a;     
+}
+
+.api-btn {
+display: flex;
+  padding: 12px 26px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  justify-items: center;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+#fact{
+    margin: 100px;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+    </Style>
+</head>
+<body>
+    <button style="background-color: green; color: white; justify-content: center;"  class="api-btn" onclick ="getFact()">Get Fact</button>
+    <p id="fact"></p>
+    <script src="fetch.js"></script>
+</body>
+</html>

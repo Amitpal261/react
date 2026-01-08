@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #22343c, #0f1f26);
+}
+
+/* Calculator body */
+.container {
+  width: 300px;
+  padding: 25px 20px 30px;
+  border-radius: 32px;
+  background: #516a73;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.55);
+}
+
+/* Display */
+.showoutput {
+  height: 80px;
+  padding: 18px 20px;
+  margin-bottom: 22px;
+  border-radius: 20px;
+  background: #7b8c93;
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 700;
+  text-align: right;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* Button grid */
+.btns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+/* All buttons */
+.btns button {
+  height: 56px;
+  border-radius: 16px;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  background: #6f848c;
+  cursor: pointer;
+  box-shadow: inset 0 -4px rgba(0, 0, 0, 0.25);
+  transition: all 0.15s ease;
+}
+
+/* Hover / press */
+.btns button:hover {
+  transform: translateY(-2px);
+}
+
+.btns button:active {
+  transform: translateY(1px);
+  box-shadow: inset 0 3px rgba(0, 0, 0, 0.25);
+}
+
+/* AC & Backspace */
+.btns button[value="allclear"],
+.btns button[value="backspace"] {
+  background: #d84f4f;
+}
+
+/* Operators */
+.btns button[value="/"],
+.btns button[value="*"],
+.btns button[value="-"],
+.btns button[value="+"] {
+  background: #d7a21e;
+}
+
+/* Tall + button */
+.btns button[value="+"] {
+  grid-row: span 1;
+}
+
+/* Equal button — RIGHT of . */
+.btns button[value="="] {
+  background: #22c55e;
+  grid-column: 4;
+  grid-row: 5;
+  grid-column: span 2;
+}
+
+/* Equal hover */
+.btns button[value="="]:hover {
+  background: #1faa50;
+ 
+}
+
+/* Number buttons */
+.btns button[value="0"],
+.btns button[value="1"],
+.btns button[value="2"],
+.btns button[value="3"],
+.btns button[value="4"],
+.btns button[value="5"],
+.btns button[value="6"],
+.btns button[value="7"],
+.btns button[value="8"],
+.btns button[value="9"],
+.btns button[value="."] {
+  background: #6f848c;
+}
+
+/* R button */
+.btns button[value="new"] {
+  background: #6f848c;
+}

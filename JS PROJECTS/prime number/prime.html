@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    body{
+        height: 100vh;
+        background: whitesmoke;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .main-box{
+       
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 12px;
+        background-color: white;
+        width: 450px;
+        padding: 40px;
+        margin: 40px,80px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        gap: 20px;
+    }
+    .input{
+        display: flex;
+        gap: 20px;
+        justify-content: space-between;
+    }
+    input{
+    height: 30px;
+    width: 200px;
+    text-align: center;
+
+    }
+    button{
+        height: 34px;
+        width: 100px;
+        border: none;
+        font-size: 16px;
+        font-weight: bold;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.2s;
+        background-color: rgb(69, 205, 59);
+        color: aliceblue;
+    }
+    button:hover{
+        background-color: green;
+    }
+</style>
+<body>
+    <div class="main-box">
+        <div class="text">
+            <h1>Prime Number Checker</h1>
+        </div>
+        <div class="input">
+            <input type="number" id="num" placeholder="Enter your number"> <span><button id="btn">SUMBIT</button></span>
+        </div>
+        <div id="output-text">
+
+        </div>
+    </div>
+    <script>
+        let number = document.getElementById("num");
+        let text = document.getElementById("output-text");
+         let btn = document.querySelector("button");
+
+        btn.addEventListener('click',function isprime(){
+            let num = Number(number.value);
+
+            if(num<=1){
+            text.textContent= num + ", is NOT prime ";
+            return;
+            }
+            let  isPrime=true;
+
+        
+            for(let i=2;i<num/2;i++){
+                if(num%i===0){
+                    isPrime= false;
+                    break;
+                }
+            }
+
+            if(isPrime){
+                text.textContent= num + ", is Prime ";
+
+            }
+            else{
+                text.textContent= num + ", is NOT Prime ";
+            }
+        })
+
+    </script>
+</body>
+</html>

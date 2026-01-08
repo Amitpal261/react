@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport">
+    <title>Document</title>
+    <link rel="stylesheet" href="bubbling.css">
+</head>
+
+<body>
+    <div class="gp">
+        Grand Parant
+        <div class="p">
+            parant
+            <div class="c">
+            child
+            </div>
+        </div>
+    </div>
+    <script>
+      let gp = document.querySelector(".gp");
+      let p = document.querySelector(".p");
+      let c = document.querySelector(".c");
+
+gp.addEventListener("click", (e) => {
+  console.log(e.target);
+  console.log("grand parant");
+  console.log(e.currentTarget);
+  e.stopPropagation();
+  console.log(this);
+});
+p.addEventListener("click", (e) => {
+  console.log(e.target);
+  console.log("parant");
+  console.log(e.currentTarget);
+  e.stopPropagation();
+  console.log(this);
+});
+c.addEventListener("click", (e) => {
+  console.log(e.target);
+  console.log("child");
+  console.log(e.currentTarget);
+  e.stopPropagation();
+  console.log(this);
+});
+    </script>
+</body>
+</html>
