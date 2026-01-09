@@ -228,28 +228,125 @@
 
 
 //  myfunc.call(stud,"delhi",12)
- 
-  
-class Students{
-  name;
-  class;
-  age;
-  learn(){
-    console.log("stduent is learing");  
-  }
-}
 
-let stud = new Students;
-stud.name = "nitin"
-stud.age = 20;
-stud.class= 10;
 
-console.log(stud);
+// class Students{
+//   name;
+//   class;
+//   age;
+//   learn(){
+//     console.log("stduent is learing");  
+//   }
+// }
 
-let stud1 = new Students;
-stud1.name = "piyush"
-stud1.age = 19;
-stud1.class= 10;
+// let stud = new Students;
+// stud.name = "nitin"
+// stud.age = 20;
+// stud.class= 10;
 
-console.log(stud1.name);
+// console.log(stud);
 
+// let stud1 = new Students;
+// stud1.name = "piyush"
+// stud1.age = 19;
+// stud1.class= 10;
+
+// console.log(stud1.name);
+
+// let a = [4, 9, 16, 25];
+
+//  let newarray = a.map((elem , index ,array) => {
+//   return elem*2;
+// })
+// console.log(newarray);
+
+// var a; //declaration
+// console.log(a);
+
+// var a= 10; // initallation
+// console.log(a);
+
+// play();
+
+// function play(){
+//   console.log("i am playing!"); // function declaration 
+
+// }
+
+// console.log(a);
+
+// var a = function play(){
+//   console.log("i am playing!"); // function exppersion 
+
+// }
+
+//let a; //declaration
+//console.log(a);
+
+//let a= 10; // initallation
+//console.log(a);
+// var hello;
+// console.log(hello);
+
+// hello();
+
+// var hello = function () {
+//   console.log("Hello");
+// };
+
+// hello();
+
+
+// let hello = function () {
+//   console.log("Hello");
+// };
+
+// {
+//   var a = 1;
+//   let b = 2;
+// }
+
+//console.log(a);
+//console.log(b); 
+
+// setTimeout(() => {
+//   console.log(5);
+// }, 3000);
+
+// var a = 1;
+// var a = 2;
+// var a= 3
+// console.log(a);
+
+//   for (var i = 0; i < 3; i++) {
+//   setTimeout(() => {
+//     console.log(i);
+//   }, 1000);
+// }
+
+// var a = 10;
+
+// (function () {
+//   console.log(a);
+//   var a = 20;
+// })();
+
+// foo(1); 
+// function foo(b) { 
+// console.log( b); 
+// } 
+// function foo1() { 
+// console.log(2); 
+// }
+
+// function outer() {
+//   console.log(a);
+//   var a = 5;
+//   return function inner() {
+//     console.log(a);
+//   };
+// }
+// outer()(); 
+
+console.log(typeof a); 
+var a = 12; 
