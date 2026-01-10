@@ -260,10 +260,10 @@
 // })
 // console.log(newarray);
 
-// var a; //declaration
-// console.log(a);
+//var a; //declaration
+//console.log(a);
 
-// var a= 10; // initallation
+// var a= 10; // initiallazation
 // console.log(a);
 
 // play();
@@ -273,17 +273,19 @@
 
 // }
 
-// console.log(a);
+// a();
 
 // var a = function play(){
 //   console.log("i am playing!"); // function exppersion 
 
 // }
 
-//let a; //declaration
-//console.log(a);
 
-//let a= 10; // initallation
+
+//let a; //declaration
+// console.log(a);
+
+// let a= 10; // initallation
 //console.log(a);
 // var hello;
 // console.log(hello);
@@ -305,9 +307,9 @@
 //   var a = 1;
 //   let b = 2;
 // }
-
-//console.log(a);
-//console.log(b); 
+// console.log(b);
+// console.log(a);
+ 
 
 // setTimeout(() => {
 //   console.log(5);
@@ -315,27 +317,28 @@
 
 // var a = 1;
 // var a = 2;
-// var a= 3
+// var a= 3;
 // console.log(a);
 
 //   for (var i = 0; i < 3; i++) {
 //   setTimeout(() => {
 //     console.log(i);
-//   }, 1000);
+//   }, 3000);
 // }
 
 // var a = 10;
 
 // (function () {
+//   //var a;
 //   console.log(a);
-//   var a = 20;
+//   var a = 20; //IIVF
 // })();
 
-// foo(1); 
-// function foo(b) { 
-// console.log( b); 
+// foo(); 
+// function foo() { 
+// console.log( 1); 
 // } 
-// function foo1() { 
+// function foo() { 
 // console.log(2); 
 // }
 
@@ -348,5 +351,28 @@
 // }
 // outer()(); 
 
-console.log(typeof a); 
-var a = 12; 
+// console.log(typeof a); 
+// var a = 12; 
+
+// console.log(foo); 
+// var foo = 10; 
+// function foo() {}
+
+
+// let x = 5;
+// console.log(x++); // post increment 5
+// console.log(x);  // 6
+// console.log(++x);// pre- increment 7
+// console.log( typeof x);//7
+
+
+// // Pre-increment
+// console.log(x--); // post decrement 7
+// console.log(x); // 6
+
+// console.log(--x); // pre decrement 5
+// console.log(x); // 5
+
+let n1, n2
+const res = (n1 = 1, n2 = 2, n1 + n2);
+console.log(res);

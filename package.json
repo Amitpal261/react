@@ -1,0 +1,15 @@
+{
+  "name": "amit",
+  "version": "1.0.0",
+  "description": "this my first project",
+  "license": "ISC",
+  "author": "amit",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "amit"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  }
+}
